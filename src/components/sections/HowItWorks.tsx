@@ -4,13 +4,13 @@ const steps = [
   {
     step: '01',
     title: 'Open the App',
-    description: 'Download the Khaqan's Rides app and open it on your phone.',
+    description: "Download the Khaqan's Rides app and open it on your phone.",
     emoji: '📱',
   },
   {
     step: '02',
     title: 'Enter Destination',
-    description: 'Set your pickup location and destination — it\'s quick and easy.',
+    description: "Set your pickup location and destination — it's quick and easy.",
     emoji: '📍',
   },
   {

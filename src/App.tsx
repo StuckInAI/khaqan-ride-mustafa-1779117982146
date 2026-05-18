@@ -1,9 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from '@/pages/Home';
-import Ride from '@/pages/Ride';
-import Drive from '@/pages/Drive';
-import Safety from '@/pages/Safety';
-import About from '@/pages/About';
 import Layout from '@/components/layout/Layout';
 
 export default function App() {
@@ -12,10 +8,10 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />
-          <Route path="ride" element={<Ride />} />
-          <Route path="drive" element={<Drive />} />
-          <Route path="safety" element={<Safety />} />
-          <Route path="about" element={<About />} />
+          <Route path="ride" element={<Home />} />
+          <Route path="drive" element={<Home />} />
+          <Route path="safety" element={<Home />} />
+          <Route path="about" element={<Home />} />
         </Route>
       </Routes>
     </BrowserRouter>
