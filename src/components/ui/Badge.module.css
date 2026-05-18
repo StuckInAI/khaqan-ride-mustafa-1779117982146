@@ -1,0 +1,30 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.green {
+  background: rgba(0, 166, 81, 0.12);
+  color: var(--color-primary-dark);
+}
+
+.yellow {
+  background: rgba(245, 200, 66, 0.15);
+  color: #a07800;
+}
+
+.blue {
+  background: rgba(59, 130, 246, 0.12);
+  color: #1d4ed8;
+}
+
+.gray {
+  background: var(--color-gray-100);
+  color: var(--color-gray-600);
+}
